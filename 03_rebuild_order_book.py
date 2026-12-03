@@ -8,8 +8,8 @@ from itertools import zip_longest
 
 from kalshieye_sample import Book, connect, files
 
-TICKER = "KXNFLGAME-26OCT12BUFLAR-BUF"  # Bills vs Rams, Monday night: YES if Buffalo wins
-AT = "2026-10-13 03:00:00+00"  # 11 PM Eastern, during the game, in an hour with full recording
+TICKER = "KXNFLGAME-26OCT25GBDET-GB"  # Packers vs Lions, Sunday afternoon: YES if Green Bay wins
+AT = "2026-10-25 22:00:00+00"  # 6 PM Eastern, during the game, in an hour with full recording
 
 con = connect()
 

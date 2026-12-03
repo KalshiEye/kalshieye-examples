@@ -3,7 +3,7 @@
 Runnable examples for working with Kalshi order book data from [Kalshi Eye](https://kalshieye.com/?utm_source=github&utm_medium=readme&utm_campaign=kalshieye-examples).
 
 Every script reads the free one-day sample on Hugging Face in place:
-[KalshiEye/kalshi-order-book-sample](https://huggingface.co/datasets/KalshiEye/kalshi-order-book-sample). That sample is October 13, 2026 for seven Kalshi series, with every order book change, trade and settlement. You don't need an account, an API key, or to download anything first. The files and columns are the same as the full archive, so the code runs unchanged on data you download.
+[KalshiEye/kalshi-order-book-sample](https://huggingface.co/datasets/KalshiEye/kalshi-order-book-sample). That sample is October 25, 2026 for seven Kalshi series, with every order book change, trade and settlement. You don't need an account, an API key, or to download anything first. The files and columns are the same as the full archive, so the code runs unchanged on data you download.
 
 ## Run them
 
@@ -18,7 +18,7 @@ python 01_quickstart.py
 |---|---|
 | [`01_quickstart.py`](01_quickstart.py) | The day's busiest NFL markets: trades, contracts, average price, first and last price. |
 | [`02_spread_and_depth.py`](02_spread_and_depth.py) | Time-weighted spread and size at the best bid and ask, hour by hour, for the 15-minute bitcoin markets. |
-| [`03_rebuild_order_book.py`](03_rebuild_order_book.py) | Rebuilds the full order book of the Bills vs Rams market from `book_l2` during the game, and checks it against the `bbo` file. |
+| [`03_rebuild_order_book.py`](03_rebuild_order_book.py) | Rebuilds the full order book of the Packers vs Lions market from `book_l2` during the game, and checks it against the `bbo` file. |
 | [`04_backtest.py`](04_backtest.py) | Buys YES at the ask five minutes before close in every 15-minute crypto market, paying Kalshi's taker fee and skipping hours with recorder gaps. |
 | [`05_calibration.py`](05_calibration.py) | Whether contracts priced at p win about p of the time, as a table and a chart. |
 
