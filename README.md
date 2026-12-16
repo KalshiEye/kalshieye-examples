@@ -2,7 +2,7 @@
 
 Runnable examples for working with Kalshi order book data from [Kalshi Eye](https://kalshieye.com/?utm_source=github&utm_medium=readme&utm_campaign=kalshieye-examples).
 
-Kalshi Eye has 340B+ rows of order books and trades from Kalshi, Polymarket and Limitless, plus Coinbase, Kraken, CF Benchmarks and Chainlink. These examples use Kalshi. Polymarket, Limitless, Coinbase and Kraken come as the same daily Parquet files, and the [data dictionary](https://kalshieye.com/docs/datasets/?utm_source=github&utm_medium=readme&utm_campaign=kalshieye-examples) lists every dataset and column.
+Kalshi Eye has 340B+ rows of order books and trades from Kalshi, Polymarket and Limitless, plus Coinbase, Kraken, CF Benchmarks and Chainlink. These examples use Kalshi. Polymarket, Limitless, Coinbase, Kraken, CF Benchmarks and Chainlink also come as daily Parquet files, each with its own columns, so these scripts need changes to read them. The [data dictionary](https://kalshieye.com/docs/datasets/?utm_source=github&utm_medium=readme&utm_campaign=kalshieye-examples) lists every dataset and column.
 
 Every script reads the free one-day sample on Hugging Face in place:
 [KalshiEye/kalshi-order-book-sample](https://huggingface.co/datasets/KalshiEye/kalshi-order-book-sample). That sample is October 25, 2026 for seven Kalshi series, with every order book change, trade and settlement. You don't need an account, an API key, or to download anything first. The files and columns are the same as the full archive, so the code runs unchanged on data you download.
