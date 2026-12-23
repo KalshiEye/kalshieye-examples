@@ -13,12 +13,13 @@ AT = "2026-10-25 22:00:00+00"  # 6 PM Eastern, during the game, in an hour with 
 
 con = connect()
 
+# Rows come in the file's order, which is the order to apply them in. Don't sort by seq: one market's rows can come
+# from two connections, and each numbers its own.
 rows = con.execute(
     f"""
     SELECT ts_recv, is_snapshot, side, price, size
     FROM '{files("book_l2", "KXNFLGAME")}'
     WHERE ticker = ? AND ts_recv::TIMESTAMPTZ <= ?::TIMESTAMPTZ
-    ORDER BY ts_recv, seq
     """,
     [TICKER, AT],
 ).fetchall()
