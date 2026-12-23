@@ -38,11 +38,11 @@ Reading from Hugging Face without an account works, but heavy use can hit Huggin
 
 ## Reading the data
 
-- Prices are dollars between 0 and 1, sizes are contracts, and timestamps are nanoseconds UTC. `ts_recv` is when the recorder received a message; order rows by it.
+- Prices are dollars between 0 and 1, sizes are contracts, and timestamps are nanoseconds UTC. `ts_recv` is when the recorder received a message. Each market's rows are already in order: keep the file's order rather than sorting by `seq`, which restarts between connections.
 - Kalshi's books are bids only. A NO bid at p is an offer to sell YES at 1 − p. `bbo`, `bbo_1m` and `book_snap_1s` show asks in YES terms already, while `book_l2` has the raw YES and NO bids (see `Book` in [`kalshieye_sample.py`](kalshieye_sample.py)).
 - `incidents` lists every hour the recorder did not see in full. The examples leave those hours out, and so should any test of a trading rule.
 
-Every column is described in the [data dictionary](https://kalshieye.com/docs/datasets/?utm_source=github&utm_medium=readme&utm_campaign=kalshieye-examples). [How to backtest Kalshi markets](https://kalshieye.com/guides/backtest-kalshi-markets/?utm_source=github&utm_medium=readme&utm_campaign=kalshieye-examples) walks through example 4 step by step, and [Kalshi vs Polymarket data](https://kalshieye.com/guides/kalshi-vs-polymarket-data/?utm_source=github&utm_medium=readme&utm_campaign=kalshieye-examples) covers what changes on Polymarket.
+Every column is described in the [data dictionary](https://kalshieye.com/docs/datasets/?utm_source=github&utm_medium=readme&utm_campaign=kalshieye-examples). [How to backtest Kalshi markets](https://kalshieye.com/guides/backtest-kalshi-markets/?utm_source=github&utm_medium=readme&utm_campaign=kalshieye-examples) walks through example 4 step by step, the [Python client](https://github.com/KalshiEye/kalshieye-python#backtest-in-nautilustrader-or-hftbacktest) loads these markets into NautilusTrader and hftbacktest, and [Kalshi vs Polymarket data](https://kalshieye.com/guides/kalshi-vs-polymarket-data/?utm_source=github&utm_medium=readme&utm_campaign=kalshieye-examples) covers what changes on Polymarket.
 
 ## License
 
